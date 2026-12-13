@@ -15,10 +15,12 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0706-design-hashmap](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0706-design-hashmap) |
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0706-design-hashmap](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0706-design-hashmap) |
 ## Linked List
 |  |
