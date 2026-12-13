@@ -23,6 +23,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0706-design-hashmap](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0706-design-hashmap) |
+| [0763-partition-labels](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0763-partition-labels) |
 | [0771-jewels-and-stones](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0771-jewels-and-stones) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Linked List
@@ -40,6 +41,7 @@
 ## String
 |  |
 | ------- |
+| [0763-partition-labels](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0763-partition-labels) |
 | [0771-jewels-and-stones](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0771-jewels-and-stones) |
 ## Sorting
 |  |
@@ -49,4 +51,12 @@
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0763-partition-labels](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0763-partition-labels) |
+## Greedy
+|  |
+| ------- |
+| [0763-partition-labels](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0763-partition-labels) |
 <!---LeetCode Topics End-->
