@@ -33,6 +33,7 @@
 |  |
 | ------- |
 | [0706-design-hashmap](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0706-design-hashmap) |
+| [0876-middle-of-the-linked-list](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Design
 |  |
 | ------- |
@@ -62,6 +63,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0392-is-subsequence](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0763-partition-labels](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0763-partition-labels) |
+| [0876-middle-of-the-linked-list](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Greedy
 |  |
 | ------- |
