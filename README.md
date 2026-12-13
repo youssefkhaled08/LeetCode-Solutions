@@ -17,12 +17,14 @@
 | ------- |
 | [0001-two-sum](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0706-design-hashmap](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0706-design-hashmap) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0706-design-hashmap](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0706-design-hashmap) |
 | [0771-jewels-and-stones](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0771-jewels-and-stones) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Linked List
 |  |
 | ------- |
@@ -39,4 +41,12 @@
 |  |
 | ------- |
 | [0771-jewels-and-stones](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0771-jewels-and-stones) |
+## Sorting
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
