@@ -22,6 +22,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0706-design-hashmap](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0706-design-hashmap) |
+| [0771-jewels-and-stones](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0771-jewels-and-stones) |
 ## Linked List
 |  |
 | ------- |
@@ -34,4 +35,8 @@
 |  |
 | ------- |
 | [0706-design-hashmap](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0706-design-hashmap) |
+## String
+|  |
+| ------- |
+| [0771-jewels-and-stones](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0771-jewels-and-stones) |
 <!---LeetCode Topics End-->
