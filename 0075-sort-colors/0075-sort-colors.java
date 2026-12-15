@@ -1,20 +1,25 @@
 class Solution {
     public void sortColors(int[] nums) {
-        int zerosCounter = 0;
-        int onesCounter = 0;
+        int zerosPtr = 0;
+        int current = 0;
+        int twosPtr = nums.length - 1;
+        int temp;
 
-        for(int num: nums){
-            if(num == 0)
-                zerosCounter++;
-            else if(num == 1)
-                onesCounter++;
+        while(current <= twosPtr){
+            if(nums[current] == 0){
+                temp = nums[zerosPtr];
+                nums[zerosPtr] = nums[current];
+                nums[current] = temp;
+                zerosPtr++;
+                current++;
+            }else if(nums[current] == 2){
+                temp = nums[twosPtr];
+                nums[twosPtr] = nums[current];
+                nums[current] = temp;
+                twosPtr--; 
+            }else{
+                current++;
+            }
         }
-
-        for(int i = 0; i < zerosCounter; i++)
-            nums[i] = 0;
-        for(int i = zerosCounter; i < zerosCounter + onesCounter; i++)
-            nums[i] = 1;
-        for(int i = zerosCounter + onesCounter; i < nums.length; i++)
-            nums[i] = 2;
     }
 }
