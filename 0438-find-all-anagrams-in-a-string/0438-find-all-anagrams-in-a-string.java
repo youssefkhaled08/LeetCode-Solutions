@@ -1,6 +1,6 @@
 class Solution {
     public List<Integer> findAnagrams(String s, String p) {
-        List<Integer> indcies = new ArrayList<>();
+        List<Integer> indices = new ArrayList<>();
         Map<Character, Integer> freqTable = new HashMap<>();
 
         for(char c: p.toCharArray()){
@@ -22,7 +22,7 @@ class Solution {
 
             while(uniqueChars == 0){
                 if(end - begin == anagramSize){
-                    indcies.add(begin);
+                    indices.add(begin);
                 }
 
                 char beginChar = s.charAt(begin);
@@ -35,6 +35,6 @@ class Solution {
             }
 
         }
-        return indcies;
+        return indices;
     }
 }
