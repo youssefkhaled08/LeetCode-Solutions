@@ -2,40 +2,38 @@ class Solution {
     public List<Integer> findSubstring(String s, String[] words) {
         List<Integer> indices = new ArrayList<>();
 
-        Map<String, Integer> freqTable = new HashMap<>();
+        Map<String, Integer> wordCount = new HashMap<>();
 
-        for(String word: words){
-            freqTable.put(word, freqTable.getOrDefault(word, 0) + 1);
+        for(String word : words){
+            wordCount.put(word, wordCount.getOrDefault(word, 0) + 1);
         }
 
-        int begin = 0;
-        int end = 0;
         int wordLen = words[0].length();
-        int totalLen = words.length * words[0].length();
-        int uniqueWords = freqTable.size();
+        int totalLen = words.length * wordLen;
 
-        for(int i = 0; i < wordLen; i++){
-            begin = i;
-            end = i;
-            uniqueWords = freqTable.size();
-            Map<String, Integer> need = new HashMap<>(freqTable);
+        for(int offset = 0; offset < wordLen; offset++){
+            Map<String, Integer> need = new HashMap<>(wordCount);
+            int missingWords = need.size();
+            int begin = offset;
+            int end = offset;
+
             while(end + wordLen <= s.length()){
-                String currentWord = s.substring(end, end + wordLen);
-                if(need.containsKey(currentWord)){
-                    need.put(currentWord, need.get(currentWord) - 1);
-                    if(need.get(currentWord) == 0) uniqueWords--;
+                String endWord = s.substring(end, end + wordLen);
+                if(need.containsKey(endWord)){
+                    need.put(endWord, need.get(endWord) - 1);
+                    if(need.get(endWord) == 0) missingWords--;
                 }
                 end += wordLen;
 
-                while(uniqueWords == 0){
+                while(missingWords == 0){
                     if(end - begin == totalLen){
                         indices.add(begin);
                     }
 
-                    String startWord = s.substring(begin, begin + wordLen);
-                    if(need.containsKey(startWord)){
-                        need.put(startWord, need.get(startWord) + 1);
-                        if(need.get(startWord) > 0) uniqueWords++;
+                    String beginWord = s.substring(begin, begin + wordLen);
+                    if(need.containsKey(beginWord)){
+                        need.put(beginWord, need.get(beginWord) + 1);
+                        if(need.get(beginWord) > 0) missingWords++;
                     }
                     begin += wordLen;
                 }
