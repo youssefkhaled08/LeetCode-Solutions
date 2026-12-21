@@ -34,6 +34,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0567-permutation-in-string](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 | [0706-design-hashmap](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0706-design-hashmap) |
 | [0763-partition-labels](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0763-partition-labels) |
 | [0771-jewels-and-stones](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0771-jewels-and-stones) |
@@ -70,6 +71,7 @@
 | [0344-reverse-string](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0567-permutation-in-string](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 | [0763-partition-labels](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0763-partition-labels) |
 | [0771-jewels-and-stones](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0771-jewels-and-stones) |
 ## Sorting
@@ -97,6 +99,7 @@
 | [0234-palindrome-linked-list](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0392-is-subsequence) |
+| [0567-permutation-in-string](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 | [0763-partition-labels](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0763-partition-labels) |
 | [0876-middle-of-the-linked-list](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [0922-sort-array-by-parity-ii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0922-sort-array-by-parity-ii) |
@@ -155,4 +158,5 @@
 | [0030-substring-with-concatenation-of-all-words](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0076-minimum-window-substring](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0567-permutation-in-string](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
