@@ -13,6 +13,7 @@
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0441-arranging-coins](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0441-arranging-coins) |
+| [1004-max-consecutive-ones-iii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 ## Array
 |  |
 | ------- |
@@ -26,6 +27,7 @@
 | [0706-design-hashmap](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0706-design-hashmap) |
 | [0904-fruit-into-baskets](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0904-fruit-into-baskets) |
 | [0922-sort-array-by-parity-ii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0922-sort-array-by-parity-ii) |
+| [1004-max-consecutive-ones-iii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Hash Table
 |  |
@@ -167,4 +169,9 @@
 | [0567-permutation-in-string](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0904-fruit-into-baskets) |
+| [1004-max-consecutive-ones-iii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
+## Prefix Sum
+|  |
+| ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
