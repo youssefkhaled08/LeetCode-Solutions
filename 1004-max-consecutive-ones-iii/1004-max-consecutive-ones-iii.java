@@ -9,13 +9,13 @@ class Solution {
             if(nums[end] == 0) zeros++;
             end++;
 
-            if(zeros > k){
+            while(zeros > k){
                 if(nums[begin] == 0) zeros--;
                 begin++;
             }
+
             maxLen = Math.max(maxLen, end - begin);
         }
-
         return maxLen;
     }
 }
