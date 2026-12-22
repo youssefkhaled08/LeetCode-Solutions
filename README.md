@@ -24,6 +24,7 @@
 | [0219-contains-duplicate-ii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0706-design-hashmap](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0706-design-hashmap) |
+| [0904-fruit-into-baskets](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0904-fruit-into-baskets) |
 | [0922-sort-array-by-parity-ii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Hash Table
@@ -41,6 +42,7 @@
 | [0706-design-hashmap](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0706-design-hashmap) |
 | [0763-partition-labels](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0763-partition-labels) |
 | [0771-jewels-and-stones](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0771-jewels-and-stones) |
+| [0904-fruit-into-baskets](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0904-fruit-into-baskets) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Linked List
 |  |
@@ -164,4 +166,5 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0643-maximum-average-subarray-i) |
+| [0904-fruit-into-baskets](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0904-fruit-into-baskets) |
 <!---LeetCode Topics End-->
