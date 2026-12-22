@@ -16,7 +16,8 @@ class Solution {
                 if(windowFreq.get(beginFruit) == 0) windowFreq.remove(beginFruit);
                 begin++;
             }
-            maxLen = Math.max(maxLen, end - begin);
+
+           maxLen = Math.max(maxLen, end - begin);
         }
         return maxLen;
     }
