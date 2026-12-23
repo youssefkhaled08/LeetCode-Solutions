@@ -19,6 +19,7 @@
 | [0278-first-bad-version](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 | [0441-arranging-coins](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0441-arranging-coins) |
 | [1004-max-consecutive-ones-iii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 ## Array
 |  |
 | ------- |
@@ -35,6 +36,7 @@
 | [0904-fruit-into-baskets](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0904-fruit-into-baskets) |
 | [0922-sort-array-by-parity-ii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [1004-max-consecutive-ones-iii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Hash Table
 |  |
