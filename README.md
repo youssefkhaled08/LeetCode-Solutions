@@ -12,6 +12,7 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 | [0441-arranging-coins](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0441-arranging-coins) |
 | [1004-max-consecutive-ones-iii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 ## Array
@@ -174,4 +175,8 @@
 |  |
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
