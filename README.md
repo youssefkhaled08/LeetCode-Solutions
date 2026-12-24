@@ -19,6 +19,7 @@
 | [0278-first-bad-version](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 | [0410-split-array-largest-sum](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0441-arranging-coins](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0441-arranging-coins) |
+| [0704-binary-search](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -35,6 +36,7 @@
 | [0219-contains-duplicate-ii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0410-split-array-largest-sum](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0643-maximum-average-subarray-i) |
+| [0704-binary-search](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0704-binary-search) |
 | [0706-design-hashmap](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0706-design-hashmap) |
 | [0875-koko-eating-bananas](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0904-fruit-into-baskets) |
