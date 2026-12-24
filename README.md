@@ -17,6 +17,7 @@
 | [0069-sqrtx](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0278-first-bad-version](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0278-first-bad-version) |
+| [0410-split-array-largest-sum](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0441-arranging-coins](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0441-arranging-coins) |
 | [1004-max-consecutive-ones-iii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -31,6 +32,7 @@
 | [0075-sort-colors](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0219-contains-duplicate-ii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
+| [0410-split-array-largest-sum](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0706-design-hashmap](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0706-design-hashmap) |
 | [0904-fruit-into-baskets](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0904-fruit-into-baskets) |
@@ -123,11 +125,13 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
+| [0410-split-array-largest-sum](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0763-partition-labels](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0763-partition-labels) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0392-is-subsequence) |
+| [0410-split-array-largest-sum](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 ## Quicksort
 |  |
 | ------- |
@@ -182,6 +186,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 ## Interactive
 |  |
