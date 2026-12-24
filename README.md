@@ -17,6 +17,7 @@
 | [0069-sqrtx](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0278-first-bad-version](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0278-first-bad-version) |
+| [0349-intersection-of-two-arrays](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0441-arranging-coins](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0441-arranging-coins) |
 | [0704-binary-search](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0704-binary-search) |
@@ -34,6 +35,7 @@
 | [0075-sort-colors](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0219-contains-duplicate-ii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
+| [0349-intersection-of-two-arrays](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0704-binary-search) |
@@ -54,6 +56,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0219-contains-duplicate-ii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
+| [0349-intersection-of-two-arrays](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 | [0706-design-hashmap](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0706-design-hashmap) |
@@ -100,6 +103,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0075-sort-colors) |
+| [0349-intersection-of-two-arrays](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0922-sort-array-by-parity-ii](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
@@ -120,6 +124,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0567-permutation-in-string](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0567-permutation-in-string) |
 | [0763-partition-labels](https://github.com/youssefkhaled08/LeetCode-Solutions/tree/master/0763-partition-labels) |
